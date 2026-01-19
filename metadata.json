@@ -1,0 +1,7 @@
+{
+  "name": "Hafazat Kitab Allah App",
+  "description": "تطبيق حفظة كتاب الله - نظام شامل لإدارة الحلقات القرآنية والطلاب والمعلمين.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
