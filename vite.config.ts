@@ -8,6 +8,10 @@ export default defineConfig(({ mode }) => {
       server: {
         port: 3000,
         host: '0.0.0.0',
+        hmr: {
+          clientPort: 3000,
+        },
+        allowedHosts: ['hafazat-kitab-allah-app.onrender.com', 'localhost']
       },
       preview: {
         port: 3000,
